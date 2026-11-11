@@ -27,5 +27,5 @@ This module has been written by Alexis de Lattre from Akretion
         'account_payment_base_oca',
         ],
     'data': ['report.xml'],
-    'installable': True,
+    'installable': False,
 }
